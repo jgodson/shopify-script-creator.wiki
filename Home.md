@@ -1,0 +1,1 @@
+Welcome to the Shopify Script Creator documentation! It's a little lacking right now, but I hope to at least document some new features and I may get to the old features if I have some time.
